@@ -38,6 +38,9 @@
 # Nx Cache
 /.nx/
 
+# Local migration evidence, target details and sanitized test artifacts
+/.migration-evidence/
+
 # Dependencies
 node_modules
 

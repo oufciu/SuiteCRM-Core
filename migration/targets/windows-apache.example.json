@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "suitecrm-windows-apache-example",
+  "status": "example-not-approved",
+  "application": "SuiteCRM-Core 8.10.2",
+  "target": {
+    "os": "Windows",
+    "edition": "Choose an explicitly approved Windows edition",
+    "webServer": "Apache 2.4; choose and verify the actual build",
+    "php": "Resolve against composer.lock and actual extensions",
+    "database": "Resolve against the vendor matrix and installer",
+    "node": "22.x satisfying the checked-out package engines",
+    "yarn": "Use packageManager from the checked-out package.json"
+  },
+  "requiredDecisions": ["target-support", "migration-scope"],
+  "requiredGates": [
+    "portability", "platform", "frontend-build", "unit",
+    "integration", "browser", "scheduler", "security",
+    "performance", "rollback"
+  ]
+}
