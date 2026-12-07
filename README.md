@@ -66,6 +66,13 @@ If you use SuiteCRM in your organisation, please consider [sponsoring the SuiteC
 Or if you want to buy the **core team** a coffee or beer? Then consider a small [donation](https://opencollective.com/SuiteCRM/contribute) to help fuel our activities.
 
 
+### Migration playbook
+
+This fork retains a [controlled migration playbook](migration/README.md),
+repository instructions and a Factory `/migrate-verified` skill. The package
+codifies the pilot workflow; it does not certify Windows support or a completed
+production migration.
+
 ### Roadmap
 
 View the [Roadmap](https://suitecrm.com/roadmap/) for details on what is coming in SuiteCRM 8.
